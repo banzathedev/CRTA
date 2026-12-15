@@ -46,3 +46,16 @@ All those questions depend on our objective and the scope that is given to us.
 For this session, I will end here for now.
 
 ![State_so_far](./state_so_far.jpeg)
+
+## Remediation
+
+* **Least Privilege & RDP Access Control (`Remote Desktop Users`):**
+  * Apply the principle of least privilege so accounts only receive the permissions strictly required for their role.
+   eg:restricting remote desktop access solely to users the realy need, and ensure to be monitoring user activities.
+  * Avoid reusing or leaving active credentials exposed from leaks or former employees; enforce strong passwords, regular credential rotation, and MFA/NLA (Network Level Authentication) on RDP.
+  * Restrict RDP access via firewall rules/allowlists so it is only reachable from authorized administrative jump hosts or subnets.
+* **Internal Network Segmentation & Lateral Movement Prevention:**
+  * Segment internal subnets (such as hosts `10.10.10.5`, `10.10.10.4`, and `10.10.10.2`) using host firewalls, VLANs, and strict ACLs to limit lateral movement and host discovery from compromised systems.
+  * Restrict unnecessary administrative/remote protocols (like RDP and SMB) between internal workstations and servers, and monitor anomalous internal connections or port forwarding/tunneling activity.
+* **User Profile & Sensitive Data Hardening:**
+  * Review and restrict permissions on user profile directories (`Users` folders) and sensitive local files so standard users cannot enumerate account details or access unauthorized data.
