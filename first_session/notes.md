@@ -75,3 +75,14 @@ Also, the most important find was the other network interface that we will be ex
 ![state](./state_so_far.jpeg)
 
 
+## Remediation
+
+* **Unrestricted WebDAV File Upload:**
+  * Disable WebDAV if unused, or restrict write/upload methods to authenticated, authorized users over HTTPS.
+  * Prevent script execution (such as PHP) inside upload directories and enforce strict allowlisting for permitted file types.
+* **Outdated FTP (`vsftpd 2.3.4`) & Anonymous Access:**
+  * Upgrade `vsftpd` and the underlying operating system/kernel to supported, patched versions.
+  * Disable anonymous FTP login (`anonymous_enable=NO`) and use SFTP instead of unencrypted FTP where possible.
+* **Network Segmentation & Egress Controls:**
+  * Enforce strict firewall rules/segmentation between the exposed web interface and internal/private network segments.
+  * Apply egress filtering and monitoring to detect or block unauthorized outbound connections (e.g., reverse shells or C2 callbacks).
