@@ -1,0 +1,6 @@
+index               [32m (Status: 200)[0m [Size: 891]
+test                [36m (Status: 301)[0m [Size: 316][34m [--> http://192.168.50.3/test/][0m
+twiki               [36m (Status: 301)[0m [Size: 317][34m [--> http://192.168.50.3/twiki/][0m
+tikiwiki            [36m (Status: 301)[0m [Size: 320][34m [--> http://192.168.50.3/tikiwiki/][0m
+phpinfo             [32m (Status: 200)[0m [Size: 47984]
+phpMyAdmin          [36m (Status: 301)[0m [Size: 322][34m [--> http://192.168.50.3/phpMyAdmin/][0m
