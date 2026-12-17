@@ -34,6 +34,18 @@ I discovered `10.10.10.2`.
 
 Also, looking into the `Users` folders, I discovered two admins.
 
+using PowerView 
+
+i listed users on domain 
+![Users](users_powerview.png)
+
+then get domain an for my suprise the ip `10.10.10.2` is the DC 
+![Domain Discovery](domain_discovery.png)
+
+also take the oportunity to get the domain SID 
+![Domain SID](Domain_SID.png)
+
+
 From here, we need to take a step back and plan our next steps:
 
 - Privilege escalation?
@@ -42,6 +54,8 @@ From here, we need to take a step back and plan our next steps:
 - Full compromise?
 
 All those questions depend on our objective and the scope that is given to us.
+
+But escalate privileges and move laterally would be common choises here. 
 
 For this session, I will end here for now.
 
